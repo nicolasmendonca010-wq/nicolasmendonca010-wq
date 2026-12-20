@@ -9,3 +9,5 @@
 🔧 maintenance apprentice
 
 📺 conglatulatory remarks in Sorocaba, Brazil
+
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nicolasmendonca010-wq)](https://github.com/anuraghazra/github-readme-stats)
